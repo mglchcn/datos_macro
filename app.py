@@ -19,8 +19,8 @@ server = app.server
 # --- 2. CONEXIÓN A GOOGLE SHEETS ---
 # Pega aquí el enlace CSV que obtuviste de Google Sheets
 # Este es un enlace de ejemplo, REEMPLÁZALO con el tuyo:
-SHEET_ID = '12LdC9uG-jQ2D2a8yA0y1XzE7jM4vK4xXzY5aB6cD7eF' # ID Ficticio
-SHEET_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3.../pub?output=csv" 
+# SHEET_ID = '12LdC9uG-jQ2D2a8yA0y1XzE7jM4vK4xXzY5aB6cD7eF' # ID Ficticio
+# SHEET_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3.../pub?output=csv" 
 
 # Si no tienes uno a mano, descomenta la linea de abajo para usar datos de prueba online:
 DATA_URL = "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/tips.csv"
